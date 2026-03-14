@@ -275,7 +275,7 @@
               <h2 class="text-dec">Learn To Code</h2>
             </div>
             <div class="intro-para text-center quote">
-              <p class="big-text">First you Learn ,then you remove the 'L'</p>
+              <p class="big-text">First you Learn ,then you remove the 'L' and you earn</p>
               <p class="small-text">An easy and organized way to explore the world of coding through the window of our website</p>
               <a href="#footer" class="btn get-quote">GIVE A SUGGESTION</a>
             </div>
